@@ -1,2 +1,0 @@
-- [`Branch Rules`]()
-- [`Commit Rules`]()
